@@ -1,2 +1,2 @@
 # DeltaX
-This is the repository for Delta course of Apna-College
+This is the repository of DeltaX course of Apna-College
