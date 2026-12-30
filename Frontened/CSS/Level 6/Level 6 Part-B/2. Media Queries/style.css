@@ -1,0 +1,51 @@
+h1 {
+  background-color: #ff0;
+  border: 2px solid #000;
+}
+
+@media (width: 400px) {
+  h1 {
+    background-color: red;
+    color: #fff;
+  }
+  div {
+    height: 100px;
+    width: 100px;
+    background-color: coral;
+  }
+}
+
+@media (min-width: 700px) { 
+  h1 {
+    background-color: greenyellow;
+  }
+}
+
+@media (max-width: 200px) {
+  h1{
+    background-color: goldenrod
+  }
+}
+
+@media (min-width: 200px) and (max-width: 300px) {
+  h1 {
+    background-color: magenta;
+  }
+}
+
+@media (orientation: landscape) {
+  h1 {
+    background-color: maroon;
+    color: #ff0;
+  }
+}
+
+/* It >= doesn't work in old browsers so we should use upper one Eg.  Safari 15.0*/
+/* @media (width >= 400px) { 
+  body {
+    background-color: blue;
+  }
+  h1 {
+    color: red;
+  }
+} */

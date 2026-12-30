@@ -1,0 +1,46 @@
+h1 {
+  text-align: center;
+  font-size: 3rem;
+}
+
+#container {
+  height: 300px;
+  width: 600px;
+  background-color: azure;
+  margin: auto;
+  border: 3px solid brown;
+  display: grid;
+  /* display: inline-grid; */
+  /* grid-template-rows: 50px 50px 50px 50px 50px;
+  grid-template-columns: 200px 200px 200px; */
+  grid-template-rows: repeat(3, 1fr);
+  grid-template-columns: repeat(3, 1fr);
+  /* row-gap: 10px;
+  column-gap: 30px; */
+  gap: 10px 30px;
+  /* justify-items: center;
+  align-items: center; */
+  place-items: center;
+}
+
+.items {
+  width: 100px;
+  height: 50px;
+  background-color: greenyellow;
+  border: 2px solid black;
+  text-align: center;
+}
+
+.i1 {
+  grid-column: 1 / 4;
+  justify-self: end;
+}
+
+.i3 {
+  grid-row: 2 / span 2;
+  align-self: end;
+}
+
+.i5 {
+  place-self: end;
+}

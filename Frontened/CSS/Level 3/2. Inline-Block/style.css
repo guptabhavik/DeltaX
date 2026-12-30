@@ -1,0 +1,15 @@
+span {
+  border: 2px solid black;
+  height: 100px; /* Not At all */
+  width: 100px;  /* Not At all */
+  padding: 50px; /* Only L & R */
+  margin: 20px;  /* Only L & R */
+}
+
+div {
+  border: 2px solid black;
+  height: 100px;
+  width: 100px; 
+  padding: 50px;
+  margin: 20px; 
+}

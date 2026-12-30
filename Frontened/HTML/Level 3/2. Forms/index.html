@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Forms</title>
+</head>
+
+<body>
+  <form action="/action.js">
+    <div>
+      <label for="Username">Enter Your Username:</label>
+      <input id="Username" type="text" placeholder="Enter Username">
+    </div>
+
+    <div>
+      <label for="password">Enter Your Password:</label>
+      <input id="password" type="password" placeholder="Enter password">
+    </div>
+
+    <div>
+      <label for="Age">Enter Your Age:</label>
+      <input id="Age" type="number" placeholder="Enter Your age">
+    </div>
+
+    <input type="time"><br>
+    <input type="color"><br>
+
+    <input type="button" value="Input Button">
+    <input type="submit">
+
+    <div>
+      <button type="submit">Submit Button</button>
+      <button type="button">Simple Button</button>
+      <button type="reset">Reset Button</button>
+    </div>
+  </form>
+
+  <br>
+  <hr><br>
+
+
+  <form action="/action.js">
+    <div>
+      <label for="Username">Enter Your Username:</label>
+      <input id="Username" type="text" placeholder="Enter Username" name="username">
+    </div>
+
+    <div>
+      <label for="password">Enter Your Password:</label>
+      <input id="password" type="password" placeholder="Enter password" name="password">
+    </div>
+    <button type="submit">Submit</button>
+  </form>
+
+
+  <br>
+  <hr><br>
+
+
+  <form action="https://www.youtube.com/results">
+    <h4>Search In Youtube</h4>
+    <input type="text" placeholder="Search" name="search_query">
+    <button>Search</button>
+  </form>
+
+
+  <br>
+  <hr><br>
+
+
+  <form action="/action.js">
+    <h4>Select Your Favorite Subject</h4>
+    <div>
+      <label for="maths">Maths</label>
+      <input type="checkbox" name="sub" id="maths" value="math">
+    </div>
+    <div>
+      <label for="phy">Physics</label>
+      <input type="checkbox" name="sub" id="phy" value="phy" checked>
+    </div>
+    <div>
+      <label for="chem">Chemistry</label>
+      <input type="checkbox" name="sub" id="chem" value="chem">
+    </div>
+    <br>
+    <button>Submit</button>
+  </form>
+
+  <br>
+  <hr><br>
+
+  <form action="/action.js">
+    <h4>Select Your Gender</h4>
+    <div>
+      <label for="male">Male&nbsp;&nbsp;&nbsp;</label>
+      <input type="radio" name="gender" id="male" value="male">
+    </div>
+    <div>
+      <label for="female">Female</label>
+      <input type="radio" name="gender" id="female" value="female">
+    </div>
+    <br>
+    <button>Submit</button>
+  </form>
+
+  <br>
+  <hr><br>
+
+  <form action="/action.js">
+    <label for="pet-select">
+      <h4>Choose a pet:</h4>
+    </label>
+
+    <select name="pets" id="pet-select">
+      <option value="dog">Dog</option>
+      <option value="cat">Cat</option>
+      <option value="hamster">Hamster</option>
+      <option value="parrot">Parrot</option>
+      <option value="spider">Spider</option>
+      <option value="goldfish">Goldfish</option>
+      <option selected> Please choose an option </option>
+    </select>
+    <button>Submit</button>
+  </form>
+
+  <br>
+  <hr><br>
+
+  <form action="/action.js">
+    <label for="vol">
+      <h4>Select your volume level:</h4>
+    </label>
+    <input type="range" id="vol" min="0" max="100" name="vol" step="5" value="50">
+    <button>Submit</button>
+  </form>
+
+  <br>
+  <hr><br>
+
+  <form action="/action.js">
+    <label for="feedback">
+      <h4>Please Provide your Valuable feedback:</h4>
+    </label>
+    <textarea name="feedback" id="feedback" rows="10" cols="100" placeholder="Write Your FeedBack Here"></textarea>
+    <button>Submit</button>
+  </form>
+</body>
+
+</html>

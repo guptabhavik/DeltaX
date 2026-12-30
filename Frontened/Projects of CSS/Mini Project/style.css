@@ -1,0 +1,138 @@
+* {
+  padding: 0;
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+.main_box {
+  height: 100vh;
+  background-image: url(photo.jpg);
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-color: #000;
+}
+
+.btn_one {
+  color: white;
+  font-size: 30px;
+  font-weight: 700;
+  position: absolute;
+  left: 16px;
+  line-height: 60px;
+  cursor: pointer;
+}
+
+.sidebar_menu {
+  position: fixed;
+  left: -300px;
+  height: 100vh;
+  width: 300px;
+  background-color: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 0 6px rgba(255, 255, 255, 0.5);
+  transition: all 250ms linear;
+}
+
+.sidebar_menu .logo {
+  position: absolute;
+  width: 100%;
+  line-height: 60px;
+  box-shadow: 0 2px 4px rgba(255, 255, 255, 0.5);
+  height: 60px;
+}
+
+.sidebar_menu .logo p {
+  position: absolute;
+  left: 25px;
+  color: white;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  cursor: default;
+}
+
+.sidebar_menu .menu {
+  position: absolute;
+  width: 100%;
+  top: 80px;
+}
+
+.btn_two i {
+  color: grey;
+  font-size: 25px;
+  line-height: 60px;
+  position: absolute;
+  left: 270px;
+  cursor: pointer;
+}
+
+.sidebar_menu .menu li {
+  margin-top: 6px;
+  padding: 15px 20px;
+}
+
+.sidebar_menu .menu i,
+a {
+  color: white;
+  text-decoration: none;
+  font-size: 20px;
+}
+
+.sidebar_menu .menu i {
+  padding-right: 20px;
+}
+
+.social_media {
+  position: absolute;
+  left: 22.5%;
+  bottom: 1rem;
+  cursor: pointer;
+}
+
+.social_media i {
+  color: white;
+  opacity: 0.5;
+  padding: 0 5px;
+}
+
+input {
+  display: none;
+}
+
+.sidebar_menu .menu li:hover {
+  transition: all 250ms linear;
+  box-shadow: 0 0 4px rgba(255, 255, 255, 0.5);
+}
+
+.btn_one :hover {
+  position: relative;
+  font-size: 35px;
+  margin-top: -2.5px;
+  right: 1.25px;
+  transition: all 50ms linear;
+}
+
+.btn_two i:hover {
+  left: 267.5px;
+  font-size: 30px;
+  transition: all 50ms linear;
+}
+
+.social_media i:hover {
+  opacity: 0.75;
+  transform: scale(1.25);
+  transition: all 250ms linear;
+}
+
+#check:checked~.sidebar_menu {
+  left: 0px;
+}
+
+#check:checked~.btn_one i {
+  opacity: 0;
+}
+
+#check:checked~.sidebar_menu>.btn_two i {
+  opacity: 1;
+}

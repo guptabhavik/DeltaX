@@ -1,0 +1,9 @@
+div {
+  width: 600px;
+  height: 800px;
+  background-color: #7aa874;
+  margin: 50px auto;
+  background-image: url(image.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+}
